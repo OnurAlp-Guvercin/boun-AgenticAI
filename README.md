@@ -12,6 +12,16 @@ Homework assignments for the Agentic AI course (DSAI 582) at Boğaziçi Universi
 
 ## Running
 
+One virtual environment at the repository root serves every assignment:
+
+```bash
+uv venv --python 3.12
+uv pip install -r requirements.txt
+ln -s ../.venv HW3/.venv
+```
+
+The link lets the commands in `HW3/README.md` (`.venv/bin/python`) use the shared environment. For the HW1 notebook, select `.venv` as the Jupyter kernel.
+
 - **HW1:** open the notebook in Jupyter or Google Colab and run the cells in order. A GPU is recommended for model inference.
 - **HW2:** written assignment; there is no code to run.
 - **HW3:** Python scripts. Setup and commands are in [HW3/README.md](HW3/README.md). Runs on CUDA, Apple Silicon (MPS) or CPU.

@@ -1,0 +1,6 @@
+-r HW3/requirements.txt
+
+# HW1 notebook
+datasets
+langchain-core
+ipykernel
